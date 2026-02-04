@@ -55,3 +55,6 @@ The board was built to operate reliably under rocket flight conditions.
 ##  Schematic Design
 <img width="1368" height="904" alt="şematik" src="https://github.com/user-attachments/assets/cd73d99b-7f21-4949-8d2f-ca57c20143a8" />
 
+
+⭐ If you find this project interesting, consider starring the repo!
+
